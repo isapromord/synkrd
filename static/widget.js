@@ -2,7 +2,7 @@
  * SynkDR Chat Widget
  * Self-contained embeddable chat widget.
  * 
- * Usage: <script src="https://synkdr.com/static/widget.js"></script>
+ * Usage: <script src="https://synkrd.github.io/static/widget.js"></script>
  * 
  * SynkDR Engine v1 — Premium Glassmorphism UI
  */
