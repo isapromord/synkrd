@@ -319,7 +319,7 @@
                             <div>
                                 <label class="block text-xs font-semibold text-gray-500 mb-1">Fulfillment API Key (Header `x-fulfillment-api-key`)</label>
                                 <div class="flex items-center gap-2">
-                                    <input type="password" id="ffApiKey" value="ff_live_trendyrd_369_synk" class="w-full px-3 py-1.5 text-xs font-mono bg-gray-50 rounded-lg border border-gray-200 text-gray-700">
+                                    <input type="password" id="ffApiKey" value="" placeholder="Pega la clave del panel de TrendyRD" autocomplete="off" class="w-full px-3 py-1.5 text-xs font-mono bg-gray-50 rounded-lg border border-gray-200 text-gray-700">
                                     <button onclick="toggleKeyVisibility()" class="p-1.5 text-gray-400 hover:text-gray-600 transition"><i class="fas fa-eye text-xs" id="ffEyeIcon"></i></button>
                                     <button onclick="copyElementText('ffApiKey')" class="p-1.5 text-gray-400 hover:text-platform-600 transition" title="Copiar"><i class="fas fa-copy text-xs"></i></button>
                                 </div>
@@ -370,7 +370,7 @@
                             <p class="text-xs text-gray-600 mb-2">Consulta todas las órdenes confirmadas pendientes de despacho por el almacén.</p>
                             <div class="text-[11px] bg-slate-900 text-emerald-400 font-mono p-2.5 rounded-lg overflow-x-auto">
 curl -X GET "https://www.trendyrd.com/api/fulfillment/orders?status=confirmado_whatsapp" \<br>
-&nbsp;&nbsp;-H "x-fulfillment-api-key: ff_live_trendyrd_369_synk"
+&nbsp;&nbsp;-H "x-fulfillment-api-key: TU_CLAVE"
                             </div>
                         </div>
 
@@ -383,7 +383,7 @@ curl -X GET "https://www.trendyrd.com/api/fulfillment/orders?status=confirmado_w
                             <p class="text-xs text-gray-600 mb-2">El almacén actualiza guía de tracking o estado (<code>en_ruta</code>, <code>entregado</code>, <code>devuelto</code>).</p>
                             <div class="text-[11px] bg-slate-900 text-emerald-400 font-mono p-2.5 rounded-lg overflow-x-auto">
 curl -X POST "https://www.trendyrd.com/api/fulfillment/orders/ORD-123/status" \<br>
-&nbsp;&nbsp;-H "x-fulfillment-api-key: ff_live_trendyrd_369_synk" \<br>
+&nbsp;&nbsp;-H "x-fulfillment-api-key: TU_CLAVE" \<br>
 &nbsp;&nbsp;-d '{"status":"en_ruta","tracking_number":"METRO-8849","courier_name":"MetroPac"}'
                             </div>
                         </div>
@@ -397,7 +397,7 @@ curl -X POST "https://www.trendyrd.com/api/fulfillment/orders/ORD-123/status" \<
                             <p class="text-xs text-gray-600 mb-2">Obtiene catálogo completo de productos con variantes (talla, color, SKU y stock actual).</p>
                             <div class="text-[11px] bg-slate-900 text-emerald-400 font-mono p-2.5 rounded-lg overflow-x-auto">
 curl -X GET "https://www.trendyrd.com/api/fulfillment/inventory" \<br>
-&nbsp;&nbsp;-H "x-fulfillment-api-key: ff_live_trendyrd_369_synk"
+&nbsp;&nbsp;-H "x-fulfillment-api-key: TU_CLAVE"
                             </div>
                         </div>
 
@@ -410,7 +410,7 @@ curl -X GET "https://www.trendyrd.com/api/fulfillment/inventory" \<br>
                             <p class="text-xs text-gray-600 mb-2">El almacén Firebase ajusta existencias reales de variantes o productos en la tienda.</p>
                             <div class="text-[11px] bg-slate-900 text-emerald-400 font-mono p-2.5 rounded-lg overflow-x-auto">
 curl -X POST "https://www.trendyrd.com/api/fulfillment/inventory/sync" \<br>
-&nbsp;&nbsp;-H "x-fulfillment-api-key: ff_live_trendyrd_369_synk" \<br>
+&nbsp;&nbsp;-H "x-fulfillment-api-key: TU_CLAVE" \<br>
 &nbsp;&nbsp;-d '{"updates":[{"sku":"POLO-M-BLK","stock":25},{"sku":"POLO-L-WHT","stock":12}]}'
                             </div>
                         </div>
